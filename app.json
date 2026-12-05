@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Soundscape",
+    "slug": "soundscape",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "soundscape",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080C18",
+    "newArchEnabled": false,
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#080C18"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.amogh9594.soundscape",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Soundscape plays nearby voice notes based on where you are.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Soundscape plays nearby voice notes based on where you are.",
+        "NSMicrophoneUsageDescription": "Soundscape records your own voice notes."
+      }
+    },
+    "android": {
+      "package": "com.amogh9594.soundscape",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#080C18"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Soundscape to use your location to play nearby stories."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow Soundscape to record your voice notes."
+        }
+      ]
+    ],
+    "extra": {
+      "router": { "origin": false },
+      "supabaseUrl": "",
+      "supabaseAnonKey": ""
+    },
+    "experiments": { "typedRoutes": false }
+  }
+}
